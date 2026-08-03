@@ -1,0 +1,32 @@
+@layer components {
+  /* Form input — rounded-full text input */
+  .form__input {
+    @apply
+      border-2 border-outline-variant rounded-full
+      focus:border-primary focus:outline-none
+      transition-colors text-body-md;
+  }
+
+  /* Form textarea — rounded-lg text area */
+  .form__textarea {
+    @apply
+      border-2 border-outline-variant rounded-lg
+      focus:border-primary focus:outline-none
+      transition-colors text-body-md
+      resize-none;
+  }
+
+  /* Metadata label — small uppercase label */
+  .meta-label {
+    @apply
+      text-label-sm font-bold
+      text-outline uppercase tracking-wider;
+  }
+
+  /* Error banner — error message container */
+  .error-banner {
+    @apply
+      bg-error-container text-on-error-container
+      rounded-lg text-label-md;
+  }
+}

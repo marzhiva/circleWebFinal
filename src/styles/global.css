@@ -1,0 +1,19 @@
+/* ---- Brand font ---- */
+.font-brand {
+  font-family: 'Quicksand', sans-serif;
+}
+
+/* ---- Scrollbar utility ---- */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ---- Text selection ---- */
+::selection {
+  background-color: #a2eff9;
+  color: #001f23;
+}

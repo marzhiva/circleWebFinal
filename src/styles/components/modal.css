@@ -1,0 +1,33 @@
+@layer components {
+  /* Modal overlay — fixed full-screen container */
+  .modal__overlay {
+    @apply
+      fixed inset-0 z-[100]
+      flex items-center justify-center;
+  }
+
+  /* Modal backdrop — semi-transparent blur layer */
+  .modal__backdrop {
+    @apply
+      absolute inset-0
+      bg-on-background/40 backdrop-blur-sm;
+  }
+
+  /* Modal panel — content container */
+  .modal__panel {
+    @apply
+      relative w-full max-h-[90vh]
+      overflow-y-auto
+      bg-surface-container-lowest rounded-lg p-lg
+      shadow-2xl mx-4
+      animate-scale-in;
+  }
+
+  /* Modal close button */
+  .modal__close {
+    @apply
+      p-2
+      hover:bg-surface-container
+      rounded-full transition-colors;
+  }
+}

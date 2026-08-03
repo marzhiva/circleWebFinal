@@ -1,0 +1,26 @@
+@layer components {
+  /* Sidebar info card */
+  .sidebar-card {
+    @apply
+      bg-surface-container-lowest rounded-lg p-md
+      shadow-soft animate-fade-up;
+  }
+
+  /* Content card — main content area */
+  .content-card {
+    @apply
+      bg-surface-container-lowest rounded-lg p-lg
+      shadow-soft;
+  }
+
+  /* Class card — activity/class listing card */
+  .class-card {
+    @apply
+      bg-surface-container-lowest rounded-lg overflow-hidden
+      shadow-soft
+      flex flex-col
+      border border-transparent
+      hover:border-primary/20 hover:shadow-soft-hover
+      transition-all animate-fade-up;
+  }
+}

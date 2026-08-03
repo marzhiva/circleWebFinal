@@ -1,0 +1,50 @@
+@import './styles/global.css';
+@import './styles/components/modal.css';
+@import './styles/components/form.css';
+@import './styles/components/card.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Quicksand', system-ui, sans-serif;
+}
+
+body {
+  font-family: 'Quicksand', system-ui, sans-serif;
+  font-weight: 500;
+  background-color: #fbf9f8;
+  color: #1b1c1c;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Quicksand', sans-serif;
+  }
+}
+
+/* ---- Animation stagger utilities (must follow @tailwind utilities) ---- */
+.stagger-0   { --stagger: 0ms; }
+.stagger-1   { --stagger: 80ms; }
+.stagger-2   { --stagger: 160ms; }
+.stagger-3   { --stagger: 240ms; }
+.stagger-4   { --stagger: 320ms; }
+.stagger-5   { --stagger: 400ms; }
+.stagger-6   { --stagger: 480ms; }
+.stagger-7   { --stagger: 560ms; }
+.stagger-8   { --stagger: 640ms; }
+.stagger-9   { --stagger: 720ms; }
+.stagger-10  { --stagger: 800ms; }
+.stagger-11  { --stagger: 880ms; }
+.stagger-12  { --stagger: 960ms; }
+.stagger-80  { --stagger: 80ms; }
+.stagger-100 { --stagger: 100ms; }
+.stagger-150 { --stagger: 150ms; }
+.stagger-160 { --stagger: 160ms; }
+.stagger-200 { --stagger: 200ms; }
+
+.animate-fade-up  { animation-delay: var(--stagger, 0ms); }
+.animate-scale-in { animation-delay: var(--stagger, 0ms); }
