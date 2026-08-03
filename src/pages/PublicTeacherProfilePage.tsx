@@ -98,6 +98,12 @@ export default function PublicTeacherProfilePage() {
                     <p className="text-body-md capitalize">{teacher.gender}</p>
                   </div>
                 )}
+                {teacher.phone_number && (
+                <div>
+                  <p className="text-outline text-label-sm font-bold uppercase tracking-wider mb-1">Phone</p>
+                  <p className="text-on-surface text-body-md">{teacher.phone_number}</p>
+                </div>
+              )}                
               </div>
             </div>
           )}

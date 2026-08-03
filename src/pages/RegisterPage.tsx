@@ -135,7 +135,7 @@ export default function RegisterPage() {
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     className="form__input w-full bg-surface-container-low px-5 py-3"
-                    placeholder="555 123 456"
+                    placeholder="555-123-456"
                   />
                 </div>
                 <div>
@@ -267,7 +267,7 @@ export default function RegisterPage() {
                       value={cert}
                       onChange={(e) => setItem(setCertificates, i, e.target.value)}
                       className="form__input flex-1 bg-surface-container-low px-5 py-3"
-                      placeholder="First Aid & CPR Certified"
+                      placeholder="Certification name"
                     />
                     {certificates.length > 1 && (
                       <button

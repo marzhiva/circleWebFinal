@@ -23,6 +23,14 @@
       animate-scale-in;
   }
 
+  .modal__panel--publish {
+    max-width: 600px;
+  }
+
+  .modal__panel--profile {
+    max-width: 560px;
+  }
+
   /* Modal close button */
   .modal__close {
     @apply

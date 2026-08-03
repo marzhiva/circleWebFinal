@@ -127,7 +127,7 @@ export default function ActivityDetailPage() {
         {/* Sidebar */}
         <div className="space-y-gutter">
           {/* Pricing card */}
-          <div className="content-card sticky top-24">
+          <div className="content-card">
             <div className="mb-4 pb-4 border-b border-outline-variant/30">
               <span className="text-headline-xl font-bold text-primary">${Number(cls.price).toFixed(0)}</span>
               <span className="text-body-md text-on-surface-variant">/month</span>

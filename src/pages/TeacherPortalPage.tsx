@@ -5,7 +5,6 @@ import { storage } from '@/lib/storage';
 import { useAuth } from '@/context/AuthContext';
 import type { ClassItem, Teacher } from '@/types/database';
 import PublishClassModal from '@/components/PublishClassModal';
-import '@/styles/teacher-portal.css';
 
 export default function TeacherPortalPage() {
   const { user, teacher, loading: authLoading, refreshTeacher } = useAuth();

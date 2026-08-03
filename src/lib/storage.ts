@@ -37,7 +37,7 @@ function seedIfNeeded(): void {
       email: 'sarah@circle.demo',
       password: 'demo1234',
       gender: 'Female',
-      phone_number: '555-0101',
+      phone_number: '555-000-111',
       date_of_birth: null,
       experience: [
         'Lead Art Instructor at Sunshine Early Learning Center',
@@ -59,7 +59,7 @@ function seedIfNeeded(): void {
       email: 'marcus@circle.demo',
       password: 'demo1234',
       gender: 'Male',
-      phone_number: '555-0102',
+      phone_number: '555-000-222',
       date_of_birth: null,
       experience: [
         'Software Engineer turned coding mentor',
@@ -81,7 +81,7 @@ function seedIfNeeded(): void {
       email: 'elena@circle.demo',
       password: 'demo1234',
       gender: 'Female',
-      phone_number: '555-0103',
+      phone_number: '555-000-333',
       date_of_birth: null,
       experience: [
         'Professional dancer and choreographer for 15 years',
