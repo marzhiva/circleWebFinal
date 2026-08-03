@@ -4,6 +4,8 @@ A platform for parents to discover youth activities and for teachers to manage c
 
 ## Getting Started
 
+link to site: https://marzhiva.github.io/circleWebFinal/
+
 ```bash
 npm install
 npm run dev
